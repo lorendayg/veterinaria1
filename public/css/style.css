@@ -1,0 +1,16 @@
+body {
+  background-image: url('../img/image.png');
+  background-size: cover; /* Asegura que la imagen cubra todo el fondo */
+  background-position: center; /* Centra la imagen */
+  background-attachment: fixed; /* Fija la imagen mientras haces scroll */
+}
+h2{
+    font-family:'Times New Roman', Times, serif; /* Cambia esta fuente a la que prefieras */
+    text-align: center; /* Centra el texto */
+    background: linear-gradient(to right, #73ff00, #024591); /* Color degradado */
+    -webkit-background-clip: text; /* Aplícalo solo al texto */
+    color: transparent; /* Hace que el color original del texto no se vea */
+    font-size: 100px; /* Tamaño de la fuente */
+    font-weight:bolder; /* Estilo de fuente */
+}
+
